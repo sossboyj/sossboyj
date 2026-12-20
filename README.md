@@ -18,12 +18,12 @@
 
 <br/>
 
-## 🪐 Mission brief
+## 🪐 About
 
 Founding Engineer. I build GTM and operations systems, storefronts and real-time apps, and I'm drawn to health tech and biotech.
 BSc Biomedical Sciences (Royal Holloway) · MSc Bioscience Entrepreneurship (UCL) · MS Software Engineering (Pace)
 
-## 🛰️ Flight deck
+## 🛰️ Tech Stack
 
 <div align="center">
 
